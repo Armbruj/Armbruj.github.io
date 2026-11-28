@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Starfinity Privacy Policy</title>
+  <title>Starfinity Privacy Policy and Terms of Use</title>
   <style>
     :root {
       color-scheme: dark;
@@ -16,263 +16,302 @@
     body {
       max-width: 780px;
       margin: 0 auto;
-      padding: 48px 24px 80px;
+      padding: clamp(24px, 6vw, 48px) 24px 80px;
       line-height: 1.65;
     }
 
-    h1, h2 {
-      color: #ffffff;
+    h1, h2, h3 { color: #fff; line-height: 1.25; }
+    h1 { margin-bottom: 0; }
+    h3 { margin-top: 1.6em; }
+    h2[id] { scroll-margin-top: 24px; }
+    .updated { color: #aeb9da; margin-top: 8px; }
+
+    nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 24px;
+      list-style: none;
+      padding: 0;
     }
 
-    h1 {
-      margin-bottom: 0;
+    article + article {
+      border-top: 1px solid #394560;
+      margin-top: 48px;
+      padding-top: 16px;
     }
 
-    .updated {
-      color: #aeb9da;
-      margin-top: 8px;
-    }
-
-    a {
-      color: #87c9ff;
-    }
+    a { color: #87c9ff; overflow-wrap: anywhere; }
+    a:focus-visible { outline: 2px solid #87c9ff; outline-offset: 4px; }
   </style>
 </head>
 <body>
   <main>
-    <h1>Starfinity Privacy Policy</h1>
-    <p class="updated">Effective date: September 10, 2026</p>
+    <h1>Starfinity</h1>
+    <p class="updated">Last updated <time datetime="2026-11-28">November 28, 2026</time></p>
 
-    <p>
-      This Privacy Policy explains how information is handled when you use
-      Starfinity.
-    </p>
+    <nav aria-label="On this page">
+      <ul>
+        <li><a href="#privacy">Privacy Policy</a></li>
+        <li><a href="#terms">Terms of Use</a></li>
+      </ul>
+    </nav>
 
-    <h2>1. Developer and contact</h2>
+    <article aria-labelledby="privacy">
+      <h2 id="privacy">Starfinity Privacy Policy</h2>
+      <p>This policy explains how Starfinity handles personal information when you use the game or visit this website.</p>
 
-    <p>
-      Starfinity is developed and published by Jens Armbruster, an
-      independent developer.
-    </p>
+      <h3 id="contact">1. Developer and contact</h3>
+      <p>
+        Jens Armbruster, the independent developer and publisher of Starfinity, is the controller
+        responsible for Starfinity's processing of personal information. Contact him at
+        <a href="mailto:starfinity.game@gmail.com">starfinity.game@gmail.com</a>.
+      </p>
+      <!-- Before publication, add the developer's business mailing address here. -->
 
-    <p>
-      Privacy enquiries:<br>
-      <a href="mailto:j.armbruster92@gmx.de">j.armbruster92@gmx.de</a>
-    </p>
+      <h3>2. Accounts and sign-in</h3>
+      <p>
+        Starfinity requires an online account to start your first campaign in the connected mobile app.
+        Sign in with Google on Android, or with Google or Apple on iOS. After the initial online setup,
+        you can continue an eligible campaign offline on the same device. Features such as rankings,
+        backup and recovery, and purchase verification require a connection.
+      </p>
+      <p>
+        Firebase Authentication processes sign-in credentials and tokens, a Firebase user ID and information
+        from your selected sign-in provider. Profile information available to Firebase can include a name
+        and an email address, depending on the provider and your choices. Starfinity uses the Firebase user
+        ID, an app-generated installation ID and session and campaign identifiers to link your account,
+        installation and active campaign. Your provider profile is separate from your in-game Commander name.
+        See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and
+        <a href="https://www.apple.com/legal/privacy/data/en/sign-in-with-apple/">Sign in with Apple privacy information</a>.
+      </p>
 
-    <h2>2. Local game data</h2>
+      <h3>3. Local saves, online verification and cloud recovery</h3>
+      <p>
+        Starfinity stores campaign progress, settings and game assets you have earned or acquired on your
+        device. Campaign save files are encrypted on the device. When online, the app sends gameplay
+        checkpoints to Starfinity's Firebase backend. These can include game events, campaign and score
+        information, reward claims, balances, item ownership and Commander profile details. The backend
+        uses these records to verify progress and scores, grant rewards and restore confirmed account data.
+      </p>
+      <p>
+        The connected app automatically uploads a copy of an eligible, confirmed campaign save when it can.
+        It stores the backup with your account to support recovery and continuing the campaign on another
+        device. Recent local progress may still be waiting to sync. Other players cannot access your
+        cloud backup through the game.
+      </p>
+      <p>
+        If you choose a photo from your library for a custom Commander portrait, the app lets you crop it
+        and stores the resulting image on your device. Starfinity does not request full photo metadata.
+        A save may include the portrait's local reference and selection setting. The image itself stays
+        on your device and is unavailable to other players through rankings.
+      </p>
 
-    <p>
-      Starfinity is primarily an offline game. Game progress, campaign state,
-      gameplay settings, locally generated player identifiers, display
-      information, unlocked content, and related game data are stored locally
-      on your device.
-    </p>
+      <h3>4. Rankings and game integrity</h3>
+      <p>
+        When your progress qualifies for an online ranking, Starfinity may publish your Commander name,
+        a separate ranking identifier, selected in-game portraits, frames and titles, scores, placements
+        and earned honors to other signed-in players. Choose a Commander name you are comfortable sharing.
+        Sign-in information, private account balances and cloud saves stay private.
+      </p>
+      <p>
+        The backend checks the consistency of submitted game records and can hold a result or restrict
+        eligibility while it is reviewed. Firebase and its hosting services may process IP addresses,
+        request and error information, and app or device integrity signals. Firebase App Check uses
+        Google Play Integrity on Android and Apple DeviceCheck on iOS in supported release builds to
+        protect the online services from unauthorized clients and abuse. You can contact the developer
+        to ask about a ranking or account restriction.
+      </p>
 
-    <p>
-      Starfinity does not currently require an online account and does not
-      upload this game data to a Starfinity server. Save files are encrypted
-      and protected against accidental corruption or modification on the
-      device.
-    </p>
+      <h3>5. Advertising and privacy choices</h3>
+      <p>
+        The mobile app uses Google's User Messaging Platform (UMP) to check advertising privacy settings
+        at startup and show a consent form when required. Where UMP makes it available, open
+        <strong>Settings &rarr; Privacy choices</strong> to review or change your selection.
+        Your device settings may also let you change advertising or tracking permissions.
+      </p>
+      <p>
+        In builds where rewarded ads are enabled, Starfinity uses Google AdMob. Watching an ad is optional.
+        Depending on your choices, your region and the build, Google and participating advertising providers
+        may process IP addresses and approximate location, app or device identifiers, advertising choices,
+        interactions with ads and diagnostics to serve and measure ads and detect invalid activity.
+        When you request a rewarded ad, the app gives Google an account identifier and a reward claim ID.
+        Google returns verification data, such as the ad transaction ID, so Starfinity can verify the reward
+        and avoid crediting it twice. See
+        <a href="https://policies.google.com/technologies/partner-sites?hl=en">how Google uses data from apps that use its services</a>.
+      </p>
 
-    <h2>3. Custom commander portraits</h2>
+      <h3>6. In-app purchases and test diagnostics</h3>
+      <p>
+        When in-app purchases are enabled, Apple or Google processes payment details through its store.
+        Starfinity processes the selected product, account-linked order or transaction identifiers, receipts
+        or purchase tokens, and purchase and refund status. We use these records to verify purchases,
+        deliver or restore eligible items and reconcile refunds and disputes. Starfinity does not receive
+        your full payment card details through store billing. See
+        <a href="https://www.apple.com/legal/privacy/en-ww/">Apple's Privacy Policy</a> and
+        <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.
+      </p>
+      <p>
+        Certain Android test builds include Firebase Crashlytics. Those builds can send crash and diagnostic
+        reports to help troubleshoot game startup and content downloads. Reports can include app and device
+        information, error codes, download stage and progress, and stack traces. The game does not attach
+        account records or saves to these download reports.
+      </p>
 
-    <p>
-      You may voluntarily select an image from your device's photo library and
-      crop it for use as a commander portrait. Starfinity requests access only
-      when you choose this feature.
-    </p>
+      <h3>7. Purposes, legal bases and recipients</h3>
+      <p>Where the GDPR applies, Starfinity relies on the following legal bases:</p>
+      <ul>
+        <li>
+          <strong>Performance of a contract (Article 6(1)(b)).</strong> We use information necessary to
+          provide your account, game features including backup and recovery, and the purchases or
+          rewards you request. This includes responding to support requests about those services.
+        </li>
+        <li>
+          <strong>Legitimate interests (Article 6(1)(f)).</strong> We protect accounts and services,
+          investigate problems, prevent fraud and cheating, and maintain reliable and fair rankings.
+          This includes verifying eligible results and displaying ranking information to other players.
+        </li>
+        <li>
+          <strong>Consent (Article 6(1)(a)).</strong> We rely on your consent for optional advertising
+          uses that require it, including personalized advertising where offered. You can withdraw
+          consent through the available privacy controls. This does not affect earlier lawful processing.
+        </li>
+        <li>
+          <strong>Legal obligations (Article 6(1)(c)).</strong> We process or retain information when
+          required by law, for example for applicable tax or accounting duties or a valid legal request.
+        </li>
+      </ul>
+      <p>
+        Recipients include Google as provider of Firebase hosting, authentication and security services,
+        the sign-in provider and app store you use, advertising providers in builds that serve ads, and
+        other signed-in players for ranking information. We may disclose information to authorities where
+        legally required. If you email us for support, we use your contact details and the information
+        you provide to respond and resolve the issue.
+      </p>
 
-    <p>
-      The application does not request the selected image's location or other
-      photo metadata. The cropped portrait is converted to a local image and
-      stored in Starfinity's application storage. It is not uploaded to a
-      Starfinity server or provided to advertising services.
-    </p>
+      <h3>8. Storage, retention and deletion</h3>
+      <ul>
+        <li>Local saves and portraits are stored on your device. You can remove a custom portrait from the app's settings. Clearing app data or uninstalling the app can remove local data.</li>
+        <li>Account, verification and ranking records are kept while they are needed for account access, confirmed progress, rankings or dispute handling. Some short-lived technical records have automatic expiry.</li>
+        <li>A newer eligible cloud backup replaces the stored snapshot. Starting over, signing out or uninstalling the app does not by itself delete your account data or its cloud backup.</li>
+        <li>Purchase, security and dispute records may be kept for applicable legal retention periods or for as long as needed to resolve claims or investigate misuse, as permitted by law.</li>
+      </ul>
+      <p>
+        To ask for erasure of personal data held by Starfinity, email the developer using the
+        <a href="#contact">contact details above</a>. We may need to verify that you control the account.
+        Google describes retention for its services in
+        <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.
+      </p>
 
-    <h2>4. Advertising</h2>
+      <h3>9. International processing</h3>
+      <p>
+        Starfinity uses Google services for its online features. Some services, including authentication,
+        may process information outside the country where you live, including in the United States.
+        Where required for transfers from the European Economic Area, the applicable safeguards depend on
+        the provider and transfer. Google's Firebase terms describe mechanisms including European
+        Commission Standard Contractual Clauses where applicable. You can consult those terms or contact
+        the developer for information about the safeguards that apply and how to obtain a copy. See the
+        <a href="https://firebase.google.com/terms/data-processing-terms/">Firebase Data Processing and Security Terms</a>.
+      </p>
 
-    <p>
-      Mobile versions of Starfinity may offer optional rewarded
-      advertisements. You choose whether to view a rewarded advertisement in
-      exchange for a clearly described in-game reward. Declining an
-      advertisement does not prevent you from continuing to play the game.
-    </p>
+      <h3>10. Your rights and children's privacy</h3>
+      <p>
+        Depending on the law that applies, you may have the right to access, correct, erase or receive a
+        portable copy of your personal information, restrict its use, or object to processing based on
+        legitimate interests. You may withdraw consent at any time and lodge a complaint with your data
+        protection authority. To exercise your rights with Starfinity, use the <a href="#contact">contact details above</a>.
+      </p>
+      <p>
+        Starfinity is not directed to children as defined by applicable privacy laws. If you believe a child
+        has provided personal information in circumstances that require a parent or guardian's consent,
+        contact the developer.
+      </p>
 
-    <p>
-      Starfinity uses AppLovin MAX to request, display, measure, and prevent
-      fraud in connection with advertisements. Depending on your device,
-      location, permissions, consent choices, and the advertising partners
-      enabled through MAX, AppLovin and its partners may automatically process:
-    </p>
+      <h3>11. Website hosting and policy changes</h3>
+      <p>
+        GitHub Pages hosts this website. GitHub may process IP addresses, browser information and request
+        records to operate and secure its service. See the
+        <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.
+        The date at the top shows when this policy was last updated. We will notify you of material
+        changes when required by law.
+      </p>
+    </article>
 
-    <ul>
-      <li>Device manufacturer, model, operating system, and app version;</li>
-      <li>IP address and approximate location derived from the IP address;</li>
-      <li>Country, language, locale, and time-zone information;</li>
-      <li>Network connection and device configuration information;</li>
-      <li>
-        Advertising identifiers, vendor identifiers, or similar device
-        identifiers when permitted;
-      </li>
-      <li>Advertising consent and tracking-preference signals;</li>
-      <li>
-        Advertisement requests, impressions, completion events, interactions,
-        and related performance information; and
-      </li>
-      <li>Device-integrity, security, and fraud-prevention signals.</li>
-    </ul>
+    <article aria-labelledby="terms">
+      <h2 id="terms">Starfinity Terms of Use</h2>
+      <p>
+        These terms apply to the Starfinity game and its online features, provided by Jens Armbruster.
+        You can reach the developer using the <a href="#contact">contact details above</a>.
+        The <a href="#privacy">Privacy Policy</a> explains how personal information is handled.
+      </p>
 
-    <p>
-      This information may be used to provide contextual or personalized
-      advertisements, measure advertising performance, limit repeated ads,
-      produce reporting, detect invalid activity, and improve advertising
-      services.
-    </p>
+      <h3>1. Using the game and your account</h3>
+      <p>
+        You may install and play Starfinity for personal use on a compatible device, subject to the
+        applicable store license terms. Use an account you are authorized to access. You need an internet
+        connection to sign in and register your first campaign in the connected app. Once admitted, an
+        eligible local campaign can continue offline. Rankings, confirmed rewards, account recovery and
+        other online features need to reconnect to the service.
+      </p>
 
-    <p>
-      Starfinity does not intentionally send your commander portrait, local
-      save contents, or chosen display name to AppLovin. Advertising placement
-      data sent by Starfinity is limited to non-sensitive technical placement
-      names, such as identifying the daily-login rewarded-ad placement.
-    </p>
+      <h3>2. Saves and changing devices</h3>
+      <p>
+        Starfinity keeps a save on your device and backs up eligible, confirmed campaign progress when
+        online. To continue on another device, sign in with the same Starfinity account and select the
+        available backup. Only the latest compatible confirmed backup can be transferred. If you played
+        offline or an upload has not completed, the backup may be behind your local save. Once a transfer
+        is confirmed, the previous installation can no longer submit updates for that campaign. If you
+        choose to start a new campaign instead, the previous active campaign is closed. Some campaign items
+        and progress may be lost. Custom portrait images are stored locally and do not transfer with the save.
+      </p>
 
-    <p>
-      For more information about AppLovin’s collection and use of your
-      information visit:
-      <a href="https://legal.applovin.com/privacy/" rel="noopener">
-        https://legal.applovin.com/privacy/
-      </a>.
-    </p>
+      <h3>3. Fair play and Commander profiles</h3>
+      <p>
+        Use a Commander name and portrait you are entitled to use. Names visible to other players must
+        not impersonate someone else, harass others or disclose another person's private information.
+        Do not tamper with submitted saves, scores, purchase or reward records, use unauthorized automation
+        to gain a ranking advantage, or interfere with Starfinity's online services. In-game automation
+        features are permitted.
+      </p>
+      <p>
+        Ranked results are subject to verification and the eligibility rules of the relevant mode or
+        season. If a result cannot be verified or there are reasonable grounds to suspect abuse, we may
+        hold the result or reward for review. If we confirm a violation, we may remove the affected
+        result, correct an affected grant, or restrict access to affected online features. Measures should
+        reflect the nature and seriousness of the issue. Contact the developer to ask for a review.
+      </p>
 
-    <p>
-      AppLovin may use additional advertising partners to provide ads. The
-      current list is available from the
-      <a href="https://legal.applovin.com/partners/" rel="noopener">
-        AppLovin Partners page
-      </a>.
-    </p>
+      <h3>4. Optional purchases and rewards</h3>
+      <p>
+        Where purchases are available, each offer describes what you receive and whether the items apply to
+        your account or the current campaign. The Apple App Store or Google Play checkout shows the actual
+        price and payment terms before you confirm. Account-wide items and eligible restorable purchases can
+        be recovered on the same Starfinity account, subject to store verification. Campaign items apply to
+        the campaign identified in the offer. They may be consumed during play or lost when you replace
+        or discard that campaign. In-game currency and items are for use in Starfinity.
+      </p>
+      <p>
+        If the app offers a rewarded advertisement, you can choose whether to watch it. The offer describes
+        the reward, which is credited after the required completion can be verified. Where a No Ads
+        entitlement is offered, it applies to the eligible rewards and account scope described in the offer.
+      </p>
+      <p>
+        For a store-billed purchase, use the store's purchase history or support flow to ask about a charge,
+        cancellation or refund. If a purchase is missing in the game, contact the developer. When a refund is
+        confirmed, Starfinity may reverse the related entitlement, currency or unused items to reflect that
+        refund, subject to applicable law. Your statutory withdrawal, refund and other consumer rights apply.
+        See <a href="https://support.apple.com/en-us/118223">Apple refund support</a> and
+        <a href="https://support.google.com/googleplay/answer/2479637?hl=en">Google Play refund support</a>.
+      </p>
 
-    <h2>5. Consent and privacy choices</h2>
-
-    <p>
-      Where required by law, Starfinity presents a consent form before
-      requesting personalized advertising or accessing an advertising
-      identifier. You can decline personalized advertising and may still
-      receive less-personalized or contextual advertisements.
-    </p>
-
-    <p>
-      Where available, you can review or change advertising privacy choices
-      through the Privacy Settings option inside Starfinity. You can also
-      change tracking and advertising permissions through your device
-      settings.
-    </p>
-
-    <h2>6. Data sharing</h2>
-
-    <p>
-      The developer does not operate a system that sells or transfers your
-      local save files or commander portrait. Advertising-related information
-      may be processed and shared by AppLovin with advertising networks,
-      advertisers, measurement providers, service providers, and other
-      partners as described in AppLovin's privacy documentation.
-    </p>
-
-    <h2>7. Retention and deletion</h2>
-
-    <p>
-      Local game data and custom portraits remain on your device until they are
-      deleted, replaced, reset through an available in-app control, or removed
-      through your device's application-data or uninstall functionality.
-    </p>
-
-    <p>
-      Because local game data is not uploaded to the developer, the developer
-      generally cannot access or remotely delete it.
-    </p>
-
-    <p>
-      AppLovin controls the retention of information collected through its
-      advertising services. AppLovin states that advertising-service
-      information is generally retained for limited periods, typically up to
-      two years, although some information may be retained for shorter or
-      longer periods where required.
-    </p>
-
-    <h2>8. International processing</h2>
-
-    <p>
-      AppLovin and its advertising partners may process information in
-      countries outside your country of residence. Their privacy policies
-      describe the safeguards they use for international transfers.
-    </p>
-
-    <h2>9. Your rights</h2>
-
-    <p>
-      Depending on where you live, you may have rights concerning personal
-      information, including rights to access, correct, delete, restrict, or
-      object to certain processing, and to withdraw consent.
-    </p>
-
-    <p>
-      You may contact the developer at
-      <a href="mailto:j.armbruster92@gmx.de">j.armbruster92@gmx.de</a>
-      concerning information controlled by Starfinity.
-    </p>
-
-    <p>
-      Requests concerning information controlled by AppLovin should be made
-      using the privacy tools and contact methods described in the
-      <a href="https://legal.applovin.com/privacy/" rel="noopener">
-        AppLovin Privacy Policy
-      </a>.
-    </p>
-
-    <p>
-      You may also have the right to submit a complaint to your local data
-      protection authority.
-    </p>
-
-    <h2>10. Children</h2>
-
-    <p>
-      Starfinity is not directed to children as defined by applicable privacy
-      laws. The developer does not knowingly use AppLovin advertising services
-      in connection with a child. If you believe that a child has provided
-      personal information or received advertising contrary to applicable law,
-      please contact
-      <a href="mailto:j.armbruster92@gmx.de">j.armbruster92@gmx.de</a>.
-    </p>
-
-    <h2>11. Website hosting</h2>
-
-    <p>
-      This website is hosted using GitHub Pages. When you visit it, GitHub may
-      process technical information such as your IP address, browser or device
-      information, request time, and pages visited to operate, secure, and
-      maintain the service.
-    </p>
-
-    <p>
-      More information is available in the
-      <a
-        href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
-        rel="noopener"
-      >
-        GitHub General Privacy Statement
-      </a>.
-    </p>
-
-    <h2>12. Changes to this policy</h2>
-
-    <p>
-      This policy may be updated when Starfinity's features, service providers,
-      or legal obligations change. The effective date at the top of this page
-      identifies the latest version.
-    </p>
+      <h3>5. Updates and consumer rights</h3>
+      <p>
+        Online features may require a compatible version of the app. Updates may fix defects, secure the
+        service, maintain compatibility or adjust game balance. Changes affecting access, use or paid
+        content are subject to applicable law, including any required notice and remedies. These terms
+        preserve your mandatory consumer rights, including statutory rights for defective digital content
+        or services and any mandatory update obligations.
+      </p>
+    </article>
   </main>
 </body>
 </html>
