@@ -47,12 +47,15 @@
 <body>
   <main>
     <h1>Starfinity</h1>
-    <p class="updated">Last updated <time datetime="2026-11-28">November 28, 2026</time></p>
+    <p class="updated">Last updated <time datetime="2026-12-18">December 18, 2026</time></p>
 
-    <nav aria-label="On this page">
+    <nav aria-label="Legal">
       <ul>
         <li><a href="#privacy">Privacy Policy</a></li>
         <li><a href="#terms">Terms of Use</a></li>
+        <li><a href="impressum.html" lang="de">Impressum</a></li>
+        <li><a href="datenschutz.html" lang="de">Deutsch</a></li>
+        <li><a href="https://starfinity-d91c2.web.app/delete-account">Delete account</a></li>
       </ul>
     </nav>
 
@@ -60,13 +63,14 @@
       <h2 id="privacy">Starfinity Privacy Policy</h2>
       <p>This policy explains how Starfinity handles personal information when you use the game or visit this website.</p>
 
-      <h3 id="contact">1. Developer and contact</h3>
+      <h3 id="contact">1. Controller and contact</h3>
       <p>
-        Jens Armbruster, the independent developer and publisher of Starfinity, is the controller
-        responsible for Starfinity's processing of personal information. Contact him at
+        The controller responsible for the game and this website is
+        <strong>Jens Armbruster</strong>. You can contact us at
         <a href="mailto:starfinity.game@gmail.com">starfinity.game@gmail.com</a>.
       </p>
-      <!-- Before publication, add the developer's business mailing address here. -->
+      <p>For the publisher’s postal address and further contact details, see the
+        <a href="impressum.html">legal notice (Impressum)</a>.</p>
 
       <h3>2. Accounts and sign-in</h3>
       <p>
@@ -118,7 +122,7 @@
         eligibility while it is reviewed. Firebase and its hosting services may process IP addresses,
         request and error information, and app or device integrity signals. Firebase App Check uses
         Google Play Integrity on Android and Apple DeviceCheck on iOS in supported release builds to
-        protect the online services from unauthorized clients and abuse. You can contact the developer
+        protect the online services from unauthorized clients and abuse. You can contact the publisher
         to ask about a ranking or account restriction.
       </p>
 
@@ -140,7 +144,7 @@
         <a href="https://policies.google.com/technologies/partner-sites?hl=en">how Google uses data from apps that use its services</a>.
       </p>
 
-      <h3>6. In-app purchases and test diagnostics</h3>
+      <h3>6. In-app purchases and Android diagnostics</h3>
       <p>
         When in-app purchases are enabled, Apple or Google processes payment details through its store.
         Starfinity processes the selected product, account-linked order or transaction identifiers, receipts
@@ -151,14 +155,41 @@
         <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.
       </p>
       <p>
-        Certain Android test builds include Firebase Crashlytics. Those builds can send crash and diagnostic
-        reports to help troubleshoot game startup and content downloads. Reports can include app and device
-        information, error codes, download stage and progress, and stack traces. The game does not attach
-        account records or saves to these download reports.
+        <strong>Optional Android diagnostics.</strong> In Android test and production builds with
+        this choice, Google Firebase Crashlytics starts only if you opt in. You may decline and play
+        normally. We store the choice on this installation, separately from your account and advertising
+        choices. Change it at any time under <strong>Settings → Crash reports and diagnostics</strong>.
+        We ask before the game requests the Google Play asset download. If installation fails, you
+        can change the choice under <strong>Diagnostics settings</strong> on the error screen.
+        After opting in there, select <strong>Send diagnostics</strong> to share the current failure
+        details held in memory, or retry to report subsequent installation problems.
+        This does not change sign-in, App Check or other service security checks.
+      </p>
+      <p>
+        With your permission, we use crash reports, startup milestones and reports of download,
+        game startup and app verification failures to diagnose problems. Reports can include app version,
+        device and operating system details, installation IDs, install source, free storage, download
+        progress, timing, verification results, error codes and stack traces. The game does not attach
+        saves or App Check tokens. Reports may be held locally and sent on a later launch if you still
+        allow reporting. With reporting on, you can also queue a startup report with a support reference.
+      </p>
+      <p>
+        Turning reporting off stops new submissions. It cannot recall data already sent or in transit.
+        The crash handler can still cache data locally until the app process ends. When reporting is
+        re-enabled, we instruct Crashlytics to discard pending reports from the earlier period.
+        With reporting off, you can review a support email draft containing the build and startup
+        error code where available. Only sending it in your email app shares the message and your email
+        address with us. This does not enable Crashlytics.
       </p>
 
+      <p>Earlier Android releases without this setting can report crashes, startup milestones
+        and errors automatically. These older reports help us diagnose technical failures and improve
+        reliability. To use the choice
+        described above, update to a version with the switch. Contact us if you wish to object to
+        earlier processing or request deletion.</p>
+
       <h3>7. Purposes, legal bases and recipients</h3>
-      <p>Where the GDPR applies, Starfinity relies on the following legal bases:</p>
+      <p>Where the GDPR applies, Starfinity relies on these legal bases.</p>
       <ul>
         <li>
           <strong>Performance of a contract (Article 6(1)(b)).</strong> We use information necessary to
@@ -168,12 +199,13 @@
         <li>
           <strong>Legitimate interests (Article 6(1)(f)).</strong> We protect accounts and services,
           investigate problems, prevent fraud and cheating, and maintain reliable and fair rankings.
-          This includes verifying eligible results and displaying ranking information to other players.
+          This includes verifying eligible results, displaying ranking information to other players,
+          securing the account deletion page, operating the website and investigating server errors.
         </li>
         <li>
-          <strong>Consent (Article 6(1)(a)).</strong> We rely on your consent for optional advertising
+          <strong>Consent (Article 6(1)(a)).</strong> We rely on your consent for optional Android Crashlytics diagnostics and for advertising
           uses that require it, including personalized advertising where offered. You can withdraw
-          consent through the available privacy controls. This does not affect earlier lawful processing.
+          consent at any time through the respective Settings controls. This does not affect earlier lawful processing.
         </li>
         <li>
           <strong>Legal obligations (Article 6(1)(c)).</strong> We process or retain information when
@@ -194,10 +226,24 @@
         <li>Account, verification and ranking records are kept while they are needed for account access, confirmed progress, rankings or dispute handling. Some short-lived technical records have automatic expiry.</li>
         <li>A newer eligible cloud backup replaces the stored snapshot. Starting over, signing out or uninstalling the app does not by itself delete your account data or its cloud backup.</li>
         <li>Purchase, security and dispute records may be kept for applicable legal retention periods or for as long as needed to resolve claims or investigate misuse, as permitted by law.</li>
+        <li>Daily database backups are kept for 30 days for disaster recovery. Data removed from the live database may remain in earlier backups until they expire.</li>
+        <li>Firebase Crashlytics retains crash stack traces and associated identifiers for 90 days before starting removal from live and backup systems.</li>
       </ul>
       <p>
-        To ask for erasure of personal data held by Starfinity, email the developer using the
-        <a href="#contact">contact details above</a>. We may need to verify that you control the account.
+        To permanently delete your account, open <strong>Settings → Delete Account</strong> in Starfinity
+        or visit the <a href="https://starfinity-d91c2.web.app/delete-account">Starfinity account deletion page</a>
+        without the app. Verify your identity using a linked sign-in provider and confirm the request.
+        Once accepted, the request blocks access to that account and starts removal of your sign-in profile,
+        Commander profile, game progress, cloud saves, rewards and ranking entries. Some seasonal ranking
+        records may remain until the final standings are calculated. Keep the private status link to check
+        completion for up to seven days after processing.
+      </p>
+      <p>
+        We keep an unlinked digital fingerprint of each purchase to prevent repeat claims.
+        Deleting your account in the game also clears its local save and custom portrait on that installation.
+        Website deletion affects online data only. Clear local game data separately on any other devices.
+        For help or other erasure requests, use the <a href="#contact">contact details above</a>.
+        We may need to verify that you control the account.
         Google describes retention for its services in
         <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.
       </p>
@@ -209,11 +255,16 @@
         Where required for transfers from the European Economic Area, the applicable safeguards depend on
         the provider and transfer. Google's Firebase terms describe mechanisms including European
         Commission Standard Contractual Clauses where applicable. You can consult those terms or contact
-        the developer for information about the safeguards that apply and how to obtain a copy. See the
+        the publisher for information about the safeguards that apply and how to obtain a copy. See the
         <a href="https://firebase.google.com/terms/data-processing-terms/">Firebase Data Processing and Security Terms</a>.
       </p>
 
       <h3>10. Your rights and children's privacy</h3>
+      <p><strong>Right to object.</strong> Where the GDPR applies, you may object at any time
+        to processing based on legitimate interests for reasons relating to your particular situation.
+        Email <a href="mailto:starfinity.game@gmail.com">starfinity.game@gmail.com</a>.
+        We will stop that processing unless we demonstrate compelling legitimate grounds that override
+        your interests, rights and freedoms, or need the data for legal claims.</p>
       <p>
         Depending on the law that applies, you may have the right to access, correct, erase or receive a
         portable copy of your personal information, restrict its use, or object to processing based on
@@ -223,10 +274,18 @@
       <p>
         Starfinity is not directed to children as defined by applicable privacy laws. If you believe a child
         has provided personal information in circumstances that require a parent or guardian's consent,
-        contact the developer.
+        contact the publisher.
       </p>
 
       <h3>11. Website hosting and policy changes</h3>
+      <p>
+        We use Google Firebase Hosting for our separate account deletion page. The page uses Firebase App Check
+        with Google reCAPTCHA Enterprise to help protect accounts and prevent automated abuse.
+        Google may process your IP address and information about your browser, device and interactions
+        with the page for this security check. See Google's
+        <a href="https://policies.google.com/privacy">Privacy Policy</a> and
+        <a href="https://policies.google.com/terms">Terms of Service</a>.
+      </p>
       <p>
         GitHub Pages hosts this website. GitHub may process IP addresses, browser information and request
         records to operate and secure its service. See the
@@ -240,78 +299,28 @@
       <h2 id="terms">Starfinity Terms of Use</h2>
       <p>
         These terms apply to the Starfinity game and its online features, provided by Jens Armbruster.
-        You can reach the developer using the <a href="#contact">contact details above</a>.
+        You can reach the publisher using the <a href="#contact">contact details above</a>.
         The <a href="#privacy">Privacy Policy</a> explains how personal information is handled.
       </p>
 
-      <h3>1. Using the game and your account</h3>
-      <p>
-        You may install and play Starfinity for personal use on a compatible device, subject to the
-        applicable store license terms. Use an account you are authorized to access. You need an internet
-        connection to sign in and register your first campaign in the connected app. Once admitted, an
-        eligible local campaign can continue offline. Rankings, confirmed rewards, account recovery and
-        other online features need to reconnect to the service.
-      </p>
-
-      <h3>2. Saves and changing devices</h3>
-      <p>
-        Starfinity keeps a save on your device and backs up eligible, confirmed campaign progress when
-        online. To continue on another device, sign in with the same Starfinity account and select the
-        available backup. Only the latest compatible confirmed backup can be transferred. If you played
-        offline or an upload has not completed, the backup may be behind your local save. Once a transfer
-        is confirmed, the previous installation can no longer submit updates for that campaign. If you
-        choose to start a new campaign instead, the previous active campaign is closed. Some campaign items
-        and progress may be lost. Custom portrait images are stored locally and do not transfer with the save.
-      </p>
-
-      <h3>3. Fair play and Commander profiles</h3>
-      <p>
-        Use a Commander name and portrait you are entitled to use. Names visible to other players must
-        not impersonate someone else, harass others or disclose another person's private information.
-        Do not tamper with submitted saves, scores, purchase or reward records, use unauthorized automation
-        to gain a ranking advantage, or interfere with Starfinity's online services. In-game automation
-        features are permitted.
-      </p>
-      <p>
-        Ranked results are subject to verification and the eligibility rules of the relevant mode or
-        season. If a result cannot be verified or there are reasonable grounds to suspect abuse, we may
-        hold the result or reward for review. If we confirm a violation, we may remove the affected
-        result, correct an affected grant, or restrict access to affected online features. Measures should
-        reflect the nature and seriousness of the issue. Contact the developer to ask for a review.
-      </p>
-
-      <h3>4. Optional purchases and rewards</h3>
-      <p>
-        Where purchases are available, each offer describes what you receive and whether the items apply to
-        your account or the current campaign. The Apple App Store or Google Play checkout shows the actual
-        price and payment terms before you confirm. Account-wide items and eligible restorable purchases can
-        be recovered on the same Starfinity account, subject to store verification. Campaign items apply to
-        the campaign identified in the offer. They may be consumed during play or lost when you replace
-        or discard that campaign. In-game currency and items are for use in Starfinity.
-      </p>
-      <p>
-        If the app offers a rewarded advertisement, you can choose whether to watch it. The offer describes
-        the reward, which is credited after the required completion can be verified. Where a No Ads
-        entitlement is offered, it applies to the eligible rewards and account scope described in the offer.
-      </p>
-      <p>
-        For a store-billed purchase, use the store's purchase history or support flow to ask about a charge,
-        cancellation or refund. If a purchase is missing in the game, contact the developer. When a refund is
-        confirmed, Starfinity may reverse the related entitlement, currency or unused items to reflect that
-        refund, subject to applicable law. Your statutory withdrawal, refund and other consumer rights apply.
-        See <a href="https://support.apple.com/en-us/118223">Apple refund support</a> and
-        <a href="https://support.google.com/googleplay/answer/2479637?hl=en">Google Play refund support</a>.
-      </p>
-
-      <h3>5. Updates and consumer rights</h3>
-      <p>
-        Online features may require a compatible version of the app. Updates may fix defects, secure the
-        service, maintain compatibility or adjust game balance. Changes affecting access, use or paid
-        content are subject to applicable law, including any required notice and remedies. These terms
-        preserve your mandatory consumer rights, including statutory rights for defective digital content
-        or services and any mandatory update obligations.
-      </p>
+      <p>Play on compatible devices for personal use under the applicable store licence. Only use
+        accounts and profile content you have permission to use. Do not impersonate others, publish private
+        information about them, cheat, tamper with scores, purchases or saves, or disrupt the service.
+        Built-in automation is allowed. We may hold disputed results for review, correct affected rewards
+        or proportionately restrict online features for confirmed violations. Contact us for a review.</p>
+      <p>Sign in online to start. Offline progress may be missing from the latest confirmed backup.
+        Transferring a campaign stops updates from the previous installation. Starting a new campaign
+        closes the previous one and can lose progress and campaign items. Custom photos stay on the device.</p>
+      <p>Where offered, purchases and rewarded ads are optional. Check the offer for its price, scope
+        and any campaign limits. The store handles payments and refunds. We verify eligible rewards,
+        restores and refunds and may reverse refunded grants where lawful. Contact us about missing items.
+        Online features may require updates. Statutory consumer rights, including rights concerning
+        withdrawal, refunds, defects and updates, remain unaffected.</p>
     </article>
+    <nav aria-label="Further information">
+      <a href="#privacy">Privacy Policy</a> · <a href="impressum.html">Impressum</a> ·
+      <a href="datenschutz.html#terms" lang="de">Nutzungsbedingungen</a>
+    </nav>
   </main>
 </body>
 </html>
